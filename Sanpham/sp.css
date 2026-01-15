@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+nav {
+    background-color: #31455A;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    padding: 30px;
+    font-size: 20px;
+}
+
+nav a:hover {
+    background-color: #46586A;
+    text-decoration: underline;
+}
+
+header {
+    background-color: #476887;
+    text-align: center;
+    color: white;
+    padding: 150px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+h2 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+header div {
+    font-size: 23px;
+    margin-bottom: 50px;
+}
+
+button {
+    width: 200px;
+    height: 100px;
+    border-radius: 10px;
+    font-size: 20px;
+    margin: 20px;
+    display: inline-block;
+}
+
+button a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.a1 {
+    background: #3498DB;
+    transition: all 1s ease;
+}
+
+.a1 a {
+    color: white;
+}
+
+.a1:hover { 
+    transform: translateY(-30px);
+    background-color: #2980B9;
+}
+
+.a2 {
+    background-color: #456685;
+    border: 2px solid white;
+    transition: all 1s ease;
+}
+
+.a2 a {
+    color: white;
+}
+
+.a2:hover {
+    transform: translateY(30px);
+    background-color: #577591;
+}
+
+.con_1 {
+    background-color: #F8F9FA;
+    width: 100%;
+    padding: 80px 20% 500px 20%;
+    height: 200px;
+}
+
+.con_1_1 {
+    font-size: 40px;
+    color: #3498DB;
+    font-weight: bold;
+    padding-bottom: 40px;
+}
+
+.info-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.tron {
+    color: #3498DB;
+    width: 40px;
+    height: 40px;
+    background-color: #3498DB;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+
+.title-blue {
+    color: #3498DB;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.content-gray {
+    color: #666;
+    font-size: 16px;
+    padding-top: 10px;
+}
+
+.description-box {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    margin-top: 50px;
+    line-height: 1.6;
+    color: #333;
+}
+
+.projects-section {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.projects-title {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2C3E50;
+    margin-bottom: 40px;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.projects-container img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    transition: all 0.5s ease;
+}
+
+.projects-container img:hover {
+    transform: scale(1.1);
+}
+
+.features-section, .registration-area {
+    padding: 60px 20%;
+    background-color: #F8F9FA;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+    color: #2C3E50;
+}
+
+.feature-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1.5px solid #48DBFB;
+    border-radius: 8px;
+    padding: 5% 80px;
+    margin-bottom: 15px;
+    background-color: #fff;
+    transition: all 0.5s ease;
+}
+
+.feature-card:hover {
+    transform: translateX(-50px);
+}
+
+.feature-content h3 {
+    color: #2C3E50;
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.feature-content p {
+    color: #7f8c8d;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.feature-icon {
+    font-size: 24px;
+    color: #95a5a6;
+    margin-left: 20px;
+}
+
+.registration-area {
+    background-color: #F8F9FA;
+    display: flex;
+    justify-content: center;
+}
+
+.registration-form-box {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2C3E50;
+}
+
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #34495e;
+    margin-bottom: 8px;
+}
+
+.form-field input[type="text"],
+.form-field input[type="email"],
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+}
+
+.radio-group label, .checkbox-group label {
+    display: block;
+    font-weight: normal;
+    font-size: 13px;
+    margin-bottom: 5px;
+    cursor: pointer;
+}
+
+.form-field textarea {
+    height: 100px;
+}
+
+.btn-submit-red {
+    width: 100%;
+    padding: 15px;
+    background-color: #E74C3C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-submit-red:hover {
+    background-color: #C0392B;
+}
+
+.benefit-container {
+    margin-top: 50px;
+    padding: 60px 20%;
+}
+
+.benefit-header {
+    color: #E74C3C;
+    font-size: 32px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.highlight-bar {
+    background-color: #FFF9DB;
+    border-left: 5px solid #F1C40F;
+    padding: 15px 20px;
+    color: #856404;
+    font-size: 18px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+}
+
+.highlight-bar .icon {
+    margin-right: 10px;
+    color: #F39C12;
+}
+
+.benefit-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.benefit-table th {
+    background-color: #C0392B;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.benefit-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    color: #333;
+    font-size: 15px;
+}
+
+.benefit-table tr.bg-light {
+    background-color: #F8F9FA;
+}
+
+tr:hover {
+    background-color: #FFF3F3 !important;
+}
+
+footer {
+    background-color: #243447;
+    color: white;
+    padding: 60px 0 30px 0;
+    text-align: center;
+}
+
+.footer-content h3 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer-content p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    opacity: 0.9;
+}
+
+.footer-line {
+    border: 0;
+    border-top: 1px solid #2C3E50;
+    margin: 30px auto;
+    width: 80%;
+}
+
+.copyright {
+    font-size: 14px;
+    opacity: 0.8;
+}
